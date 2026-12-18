@@ -1,6 +1,3 @@
--- Deobfuscated & Structured Luau: Rivals
--- Blocks: 1857, Closures: 247 (238 structured, 9 cyclic), Main: cyclic, Inlined: 89, StringsInlined: 0
-
 local _U = {}
 local _F = {}
 
